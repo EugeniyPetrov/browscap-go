@@ -1,4 +1,4 @@
-IMAGE_NAME=eugeniypetrov/browscap-go
+IMAGE_NAME=registry.schrodingersteam.com/oksanateam/images/browscap-go
 VERSION?=$(shell git describe --tags --always --dirty)
 
 build:
